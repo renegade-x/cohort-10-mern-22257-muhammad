@@ -3,7 +3,7 @@ import { sanitizeNoteHtml } from '../../src/utils/sanitize';
 
 describe('sanitizeNoteHtml', () => {
   it('keeps the formatting the editor produces', () => {
-    const html = '<h2>List</h2><p><strong>bold</strong> and <em>italic</em></p><ul><li>one</li></ul><pre><code>x = 1</code></pre>';
+    const html = '<h2>List</h2><p><strong>bold</strong>, <em>italic</em> and <u>underlined</u></p><ul><li>one</li></ul><pre><code>x = 1</code></pre>';
 
     expect(sanitizeNoteHtml(html)).to.equal(html);
   });

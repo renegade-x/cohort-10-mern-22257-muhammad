@@ -6,6 +6,7 @@
   --color-text-muted: #6b7280;
   --color-primary: #2563eb;
   --color-primary-hover: #1d4ed8;
+  --color-primary-light: #dbeafe;
   --color-danger: #dc2626;
   --color-danger-bg: #fee2e2;
   --color-success: #16a34a;
@@ -366,6 +367,102 @@ pre {
   padding: var(--space-6) var(--space-4);
   color: var(--color-text-muted);
   text-align: center;
+}
+
+/* Note editor */
+
+.field-label {
+  font-weight: 500;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.form-actions .btn {
+  text-decoration: none;
+}
+
+.editor {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+}
+
+.editor:focus-within {
+  border-color: var(--color-primary);
+  outline: 2px solid var(--color-primary);
+}
+
+.editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.toolbar-button {
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.toolbar-button:hover:not(:disabled) {
+  background: var(--color-bg);
+}
+
+.toolbar-button.is-active {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.toolbar-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.toolbar-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+}
+
+.editor-content {
+  min-height: 300px;
+  padding: var(--space-4);
+  outline: none;
+  overflow-wrap: anywhere;
+}
+
+.editor-content > * + * {
+  margin-top: var(--space-3);
+}
+
+.editor-content p,
+.editor-content h2,
+.editor-content ul,
+.editor-content ol,
+.editor-content blockquote {
+  margin-bottom: 0;
+}
+
+.editor-content ul,
+.editor-content ol {
+  padding-left: var(--space-5);
+}
+
+.editor-content blockquote {
+  margin-left: 0;
+  padding-left: var(--space-4);
+  border-left: 3px solid var(--color-border);
+  color: var(--color-text-muted);
 }
 
 /* Profile */

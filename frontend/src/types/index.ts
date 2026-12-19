@@ -26,6 +26,15 @@ export interface NotesResponse {
   notes: Note[];
 }
 
+export interface NoteResponse {
+  note: Note;
+}
+
+export interface NoteInput {
+  title: string;
+  content: string;
+}
+
 export interface ErrorResponse {
   error: {
     message: string;

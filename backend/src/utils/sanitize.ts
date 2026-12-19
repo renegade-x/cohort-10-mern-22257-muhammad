@@ -7,6 +7,7 @@ const ALLOWED_TAGS = [
   'br',
   'strong',
   'em',
+  'u',
   's',
   'code',
   'pre',

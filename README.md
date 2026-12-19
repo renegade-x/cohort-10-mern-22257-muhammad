@@ -3,7 +3,7 @@ Cohort 10 — MERN (NodeJS+ReactJS) assignment for Muhammad Hassan Khan
 
 A notes app where each user can sign up, log in and keep their own private notes with a rich text editor. The backend is Node + Express + TypeScript with MongoDB, the frontend is React + TypeScript.
 
-This is still being built. So far the backend has user accounts (signup, login, logout) and the notes API, and the frontend has signup, login, the notes dashboard (list and delete) and the profile page.
+This is still being built. So far the backend has user accounts (signup, login, logout) and the notes API, and the frontend has signup, login, the notes dashboard, the rich text note editor and the profile page.
 
 ## Requirements
 
@@ -58,7 +58,7 @@ All routes are under `/api`. Routes marked with auth need an `Authorization: Bea
 | PUT | `/notes/:id` | yes | Body `{ title, content }`, replaces the note. Returns `{ note }` |
 | DELETE | `/notes/:id` | yes | Returns 204 |
 
-`title` is required (up to 150 characters). `content` is the editor's HTML and can be empty. It's cleaned on the server before saving, so only basic formatting tags are kept (paragraphs, headings, bold, italic, strike, lists, quotes, code, horizontal rules).
+`title` is required (up to 150 characters). `content` is the editor's HTML and can be empty. It's cleaned on the server before saving, so only basic formatting tags are kept (paragraphs, headings, bold, italic, underline, strike, lists, quotes, code, horizontal rules).
 
 You only ever see your own notes. Asking for someone else's note, or an id that doesn't exist, returns 404.
 
