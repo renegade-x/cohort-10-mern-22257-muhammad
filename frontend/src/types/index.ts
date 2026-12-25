@@ -26,6 +26,21 @@ export interface NotesResponse {
   notes: Note[];
 }
 
+export interface NoteFilters {
+  q: string;
+  // An empty period means any time
+  period: '' | 'today' | '7d' | '30d';
+  sort: 'newest' | 'oldest';
+}
+
+export interface ExportFile {
+  notes: Omit<Note, 'id'>[];
+}
+
+export interface ImportResponse {
+  imported: number;
+}
+
 export interface NoteResponse {
   note: Note;
 }

@@ -3,7 +3,7 @@ Cohort 10 — MERN (NodeJS+ReactJS) assignment for Muhammad Hassan Khan
 
 A notes app where each user can sign up, log in and keep their own private notes with a rich text editor. The backend is Node + Express + TypeScript with MongoDB, the frontend is React + TypeScript.
 
-This is still being built. So far the backend has user accounts (signup, login, logout) and the notes API with search, export and import, and the frontend has signup, login, the notes dashboard, the rich text note editor and the profile page.
+This is still being built. So far the backend has user accounts (signup, login, logout) and the notes API with search, export and import, and the frontend has signup, login, the notes dashboard (search, filters, export and import), the rich text note editor and the profile page.
 
 ## Requirements
 

@@ -278,6 +278,34 @@ pre {
   text-decoration: none;
 }
 
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.search-bar .field {
+  flex: 1 1 130px;
+}
+
+.search-bar .search-text {
+  flex-basis: 100%;
+}
+
+@media (min-width: 640px) {
+  .search-bar .search-text {
+    flex: 3 1 240px;
+  }
+}
+
+.export-import {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
 .container > .alert-error {
   margin-bottom: var(--space-4);
 }
